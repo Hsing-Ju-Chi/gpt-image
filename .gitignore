@@ -1,0 +1,7 @@
+.DS_Store
+# 使用者自己的金鑰與花費紀錄，絕不上傳
+api-key.txt
+usage-log.csv
+# 預設存圖資料夾
+GPT生圖/
+__pycache__/
