@@ -10,9 +10,9 @@
 
 ## 要先準備
 
-- Claude Code（電腦版 Claude App 的 Code 分頁也算）。Claude Code 只在 Claude 付費方案提供。
+- Claude Code（電腦版 Claude App 的 Code 分頁也算）。Claude Code 只在 Claude 付費方案提供（2026 年 11 月的官方資訊）。
 - OpenAI API 帳號：已經儲值、建好金鑰。
-- Python 3（Mac 第一次用會跳出要你安裝「命令列開發者工具」的視窗，按安裝就好）。
+- Python 3（Mac 第一次用，可能會跳出要你安裝「命令列開發者工具」的視窗，按安裝就好）。
 
 OpenAI 帳號怎麼開、怎麼儲值、費用試算、電商和社群圖的提示詞範例，都在完整教學頁：
 
@@ -48,7 +48,7 @@ python3 ~/.claude/skills/gpt-image/gen.py --setup
 
 ## 金鑰放在哪
 
-`gen.py --setup` 會在 skill 資料夾裡建立 `api-key.txt`，你自己把金鑰貼進去。這個檔案只在你的電腦上，不會出現在對話裡，Claude 也被要求不能打開它。
+`gen.py --setup` 會在 skill 資料夾裡建立 `api-key.txt`，你自己把金鑰貼進去。這個檔案只在你的電腦上，不會出現在對話裡；`SKILL.md` 也規定 Claude 不能打開它。
 
 金鑰就像帳戶密碼：不要把整個 `gpt-image` 資料夾傳給別人。金鑰外洩時，到 OpenAI 後台的 API keys 頁刪掉那把、建一把新的，再執行 `gen.py --setup` 貼新的。
 
